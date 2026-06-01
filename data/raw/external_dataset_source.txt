@@ -1,0 +1,10 @@
+External Dataset Source
+
+Dataset awal berupa kumpulan gambar struk belanja yang digunakan pada tahap OCR dan pseudo labeling.
+
+Source:
+https://drive.google.com/drive/folders/1VvFoWJRaHZ9e-YEsulMWMlPaKM6a6OiC?usp=sharing
+https://drive.google.com/drive/folders/1IXy8VdTVFEwUPCyxA7cT7w_5jRmncNlo?usp=sharing
+
+Catatan:
+Dataset gambar tidak disertakan langsung dalam folder project karena ukuran file besar. File yang disimpan dalam repository adalah hasil pemrosesan utama berupa pseudo labels dan dataset processed yang digunakan untuk audit, validasi, EDA, dan dashboard.

@@ -1,0 +1,4 @@
+ai_usage_status,count
+usable_for_detection,1265
+usable_for_detection_need_image_check,83
+check_duplicate_before_use,6
