@@ -87,6 +87,8 @@ data/processed/struk_belanja_merged.csv
 
 Dashboard interaktif Streamlit untuk menampilkan ringkasan dataset, distribusi audit category, status penggunaan data untuk AI Engineer, EDA OCR, top keyword OCR, data explorer, dan preview category taxonomy.
 
+**Link Dashboard Streamlit: https://fastworks-dashboard-fst-data-science.streamlit.app/**
+
 ```bash
 cd FAST_receipt_detection_v1
 pip install -r requirements.txt
